@@ -1,0 +1,21 @@
+id,question,optionA,optionB,optionC,optionD,correct_option,difficulty,topic
+1,Which keyword is used to create a function in Python?,func,def,function,lambda,B,Easy,Basics
+2,What is the output of: print(type([]))?,<class 'list'>,<class 'tuple'>,<class 'dict'>,<class 'set'>,A,Easy,Data Types
+3,Which of the following is immutable?,list,dict,tuple,set,C,Easy,Data Types
+4,How do you start a comment in Python?,//,<!--,#,/*,C,Easy,Basics
+5,Which method adds an element to the end of a list?,append(),add(),insert(),extend(),A,Easy,Lists
+6,What does 'len' function return for a string?,Number of words,Number of characters,ASCII value,Number of lines,B,Easy,Strings
+7,Which statement is used for exception handling?,try-except,do-catch,try-catch,handle-except,A,Easy,Exceptions
+8,What is a lambda in Python?,A named function,An anonymous function,A module,A class,B,Easy,Functions
+9,Which of the following creates a dictionary?,{},[],(),<>,A,Easy,Data Types
+10,How do you create a virtual environment in Python 3?,python -m venv env,virtualenv env,pyenv create env,venv create env,A,Medium,Environment
+11,"What is the output of: list(range(0,5))?","[0,1,2,3]","[1,2,3,4,5]","[0,1,2,3,4]",[5],C,Easy,Control Flow
+12,Which keyword is used to define a class?,class,def,struct,object,A,Easy,OOP
+13,What is the purpose of '__init__' method in a class?,Destructor,Class method,Constructor to initialize object,Static method,C,Easy,OOP
+14,"Which built-in function returns an iterator that yields pairs (index, value)?",map(),enumerate(),zip(),iter(),B,Medium,Built-ins
+15,What does the 'yield' keyword do?,Returns a value and stops function,Creates a generator and yields a value,Raises an exception,Defines a coroutine,B,Medium,Generators
+16,Which module is commonly used for regular expressions?,re,regex,regexp,pyregex,A,Medium,Modules
+17,What is list comprehension equivalent to?,for-loop creating list,map only,filter only,while-loop only,A,Easy,List Comprehension
+18,How would you open a file for writing (overwrite) in Python?,"open('file.txt','r')","open('file.txt','w')","open('file.txt','a')","open('file.txt','x')",B,Easy,File I/O
+19,Which decorator is used to convert a method into a class method?,@staticmethod,@classmethod,@property,@decorator,B,Medium,Decorators
+20,What is the output of: print('Hello'.lower())?,HELLO,hello,Hello,Error,B,Easy,Strings

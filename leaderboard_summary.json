@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Aice",
+        "score": "10/20",
+        "rank": 1
+    },
+    {
+        "name": "Bob",
+        "score": "7/20",
+        "rank": 2
+    },
+    {
+        "name": "Charles",
+        "score": "7/20",
+        "rank": 3
+    }
+]
